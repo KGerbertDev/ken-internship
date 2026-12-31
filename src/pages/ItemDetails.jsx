@@ -66,7 +66,7 @@ const ItemDetails = () => {
         <div id="top"></div>
         <section aria-label="section" className="mt90 sm-mt-0">
           <div className="container">
-            <div className="row">
+            <div className="row" data-aos="fade-up">
               <div className="col-md-6 text-center">
                 <img
                   src={item.nftImage}

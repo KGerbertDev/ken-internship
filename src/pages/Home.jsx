@@ -17,10 +17,18 @@ const Home = () => {
         <div id="top"></div>
         <Landing />
         <LandingIntro />
-        <HotCollections />
-        <NewItems />
-        <TopSellers />
-        <BrowseByCategory />
+        <div data-aos="fade-in">
+          <HotCollections />
+        </div>
+        <div data-aos="fade-in">
+          <NewItems />
+        </div>
+        <div data-aos="fade-in">
+          <TopSellers />
+        </div>
+        <div data-aos="fade-up">
+          <BrowseByCategory />
+        </div>
       </div>
     </div>
   );

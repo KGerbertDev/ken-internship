@@ -48,6 +48,7 @@ const ExploreItems = () => {
       {items.slice(0, visible).map((item) => (
         <div
           key={item.id}
+          data-aos="fade-up"
           className="d-item col-lg-3 col-md-6 col-sm-6 col-xs-12"
           style={{ display: "block", backgroundSize: "cover" }}
         >
