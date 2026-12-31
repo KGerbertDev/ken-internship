@@ -28,7 +28,7 @@ const ItemDetails = () => {
         <div className="no-bottom no-top" id="content">
           <section aria-label="section" className="mt90 sm-mt-0">
             <div className="container">
-              <div className="row" data-aos="fade-up">
+              <div className="row">
                 <div className="col-md-6 text-center">
                   <Skeleton width="100%" height="500px" />
                 </div>
@@ -66,7 +66,7 @@ const ItemDetails = () => {
         <div id="top"></div>
         <section aria-label="section" className="mt90 sm-mt-0">
           <div className="container">
-            <div className="row">
+            <div className="row" data-aos="fade-up">
               <div className="col-md-6 text-center">
                 <img
                   src={item.nftImage}
